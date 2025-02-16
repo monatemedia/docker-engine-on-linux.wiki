@@ -1,5 +1,8 @@
 # Resources
 
+## Build and run Django in Docker in 10 minutes
+
+[Build and run Django in Docker in 10 minutes (+ bonus tips)](https://youtu.be/JLdEbb8Hcww?si=RkYFqloddkJ4ZZEe)
 
 ## Docker Image Best Practices
 
