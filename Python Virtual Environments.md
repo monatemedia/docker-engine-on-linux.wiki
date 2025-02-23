@@ -114,6 +114,62 @@ Run
 
 These command should resolve any issues! 🚀
 
+---
+
+## Check Installed Packages
+
+To check which packages are installed in your **Pipenv** virtual environment, use one of the following methods:
+
+### **1. List Installed Packages**
+```bash
+pipenv graph
+```
+- Shows a **dependency tree** of installed packages.
+
+---
+
+### **2. Show Detailed Installed Packages**
+```bash
+pipenv run pip list
+```
+- Displays a **flat list** of installed packages and their versions.
+
+---
+
+### **3. Check Installed Packages in `Pipfile`**
+```bash
+cat Pipfile
+```
+- Shows **declared** dependencies (but not their installed versions).
+
+---
+
+### **4. Check Installed Packages in `Pipfile.lock`**
+```bash
+cat Pipfile.lock
+```
+or
+```bash
+pipenv lock -r
+```
+- Lists **exact versions** of installed dependencies.
+
+---
+
+### **5. Verify if a Specific Package is Installed**
+```bash
+pipenv run pip show package_name
+```
+Example:
+```bash
+pipenv run pip show django
+```
+- Displays details like **version, location, dependencies, etc.**
+
+Let me know if you need more help! 🚀
+
+---
+
 ## Installing A Package
 
 To install packages using **Pipenv**, follow these steps:

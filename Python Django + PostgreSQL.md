@@ -1,4 +1,4 @@
-# Python Django + PostgreSQL + Docker
+<!-- # Python Django + PostgreSQL + Docker -->
 
 You could use this example app as a base for your new project or as a guide to Dockerize your existing Django app.
 
@@ -43,7 +43,7 @@ pipenv install gunicorn whitenoise
  ```sh
  pipenv install django-debug-toolbar --dev
  ```
- 
+
 
 
 
