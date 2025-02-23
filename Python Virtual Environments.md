@@ -1,5 +1,12 @@
 # Python Virtual Environments
 
+A quick guide to running basic commands in `pipenv`.
+
+Managing your application's dependencies in development is best handled in a virtual environment. This prevents different versions of a package clashing, and ensures that each app has the correct version of a package and dependency load.
+
+
+## Virtual Environment Basics
+
 To check if your Pipenv virtual environment is running, try the following methods:
 
 ### 1. Check if Pipenv shell is active
@@ -106,3 +113,72 @@ Run
    ```
 
 These command should resolve any issues! 🚀
+
+## Installing A Package
+
+To install packages using **Pipenv**, follow these steps:
+
+### **1. Install a Package**
+```bash
+pipenv install package_name
+```
+Example:
+```bash
+pipenv install django
+```
+- This installs `django` and adds it to your `Pipfile`.
+
+---
+
+### **2. Install a Package Only for Development**
+```bash
+pipenv install package_name --dev
+```
+Example:
+```bash
+pipenv install black --dev
+```
+- This installs `black` **only for development** (it won't be installed in production).
+
+---
+
+### **3. Install Multiple Packages at Once**
+```bash
+pipenv install requests numpy pandas
+```
+
+---
+
+### **4. Install a Specific Version**
+```bash
+pipenv install django==5.0.7
+```
+- Installs Django version **5.0.7**.
+
+---
+
+### **5. Install Packages from a `requirements.txt` File**
+```bash
+pipenv install -r requirements.txt
+```
+
+---
+
+### **6. Install All Dependencies from `Pipfile.lock`**
+```bash
+pipenv install
+```
+- Installs all dependencies listed in `Pipfile.lock`.
+
+---
+
+### **7. Uninstall a Package**
+```bash
+pipenv uninstall package_name
+```
+Example:
+```bash
+pipenv uninstall django
+```
+
+Let me know if you need more help! 🚀
