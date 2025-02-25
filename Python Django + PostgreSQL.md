@@ -44,16 +44,17 @@ pipenv install gunicorn whitenoise
  pipenv install django-debug-toolbar --dev
  ```
 
+## Configure Gunicorn
 
 
 
-## Prerequisites
+## Configure White Noise
 
-We need to add the following packages to our requirements.txt
+See the documentation for [White Noise](https://whitenoise.readthedocs.io/en/stable/django.html)
 
-- gunicorn
 
-After adding the packages we can generate a new requirements.txt
+## Run `pip freeze`
+
 
 ```sh
 pipenv pip freeze > requirements.txt
