@@ -132,7 +132,7 @@ Not reproduced in full here since the concrete implementation is app-specific (P
 
 Staging and production can share a single VPS — `docker-compose.yml`'s `name:` (i.e. `COMPOSE_PROJECT_NAME`) namespaces every container, volume, and network per environment, so `{app}-staging-{app}-web-1` and `{app}-production-{app}-web-1` coexist without collision. Two things still have to be unique **per environment**, and Denlin won't catch it for you if they aren't:
 
-1. **`WORK_DIR`** — e.g. `/home/{user}/{app}-staging` vs `/home/{user}/{app}`. See the warning above for exactly what goes wrong if these ever match.
+1. **`WORK_DIR`** — e.g. `/home/{user}/{app}-staging` vs `/home/{user}/{app}-production`. See the warning above for exactly what goes wrong if these ever match.
 2. **Host ports** — `DOCKER_WEB_PORT`, `DOCKER_POSTGRES_PORT`, `DOCKER_REDIS_PORT` must not collide between the two environments (or with any other app on the same VPS).
 
 ## Secrets: two separate systems, on purpose
